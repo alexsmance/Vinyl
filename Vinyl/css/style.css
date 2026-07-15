@@ -1,0 +1,38 @@
+:root {
+  --font-weight: 450;
+  --font-width: 100;
+}
+
+@font-face {
+  font-family: 'Satoshi';
+  src: 
+    url('../assets/Satoshi-Variable.woff2') format('woff2'),
+    url('../assets/Satoshi-Variable.woff') format('woff'),
+    url('../assets/Satoshi-Variable.ttf') format('truetype');
+  font-weight: 300 900;
+  font-display: swap;
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Satoshi', system-ui, sans-serif;
+}
+
+header {
+  background: transparent;
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+}
+
+body {
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+  min-height: 100vh;
+  background: #f0f0f0;
+}
+
